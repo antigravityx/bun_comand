@@ -1,0 +1,18 @@
+Para comenzar a estudiar y practicar con Bun en este inicio de 2026, los recursos más relevantes se centran en su ecosistema "todo en uno" (runtime, gestor de paquetes y bundler) que sigue ganando terreno frente a Node.js y Deno por su velocidad y soporte nativo de TypeScript. 
+A continuación, los documentos y webs esenciales actualizados:
+1. Documentación Oficial y Guías de Inicio
+La fuente principal e indispensable es el sitio oficial, que se mantiene como el estándar de oro para 2026:
+Bun Documentation (Oficial): Es la referencia completa. Incluye guías sobre las Built-in APIs (como Bun.serve para servidores HTTP o Bun.sqlite para bases de datos rápidas) y su compatibilidad con Node.js.
+Quickstart Guide: El punto de partida ideal para aprender a inicializar proyectos con bun init y ejecutar archivos TypeScript de forma nativa. 
+2. Roadmap y Ecosistema 2026
+Para estar al día con las capacidades más recientes del lenguaje y su entorno:
+Bun Roadmap (GitHub): Permite ver las prioridades de desarrollo para 2026, como la mejora continua en la compatibilidad con el ecosistema de Node y nuevas APIs nativas.
+Ecosystem Guides: Tutoriales actualizados para integrar Bun con los frameworks líderes de 2026 como Next.js, Astro, Elysia (el framework web más rápido para Bun) y Hono. 
+3. Recursos de Práctica y Aprendizaje (Comunidad)
+Bun on Dev.to: Artículos técnicos y tutoriales prácticos, como la creación de librerías modernas de TypeScript usando Bun en 2026.
+YouTube - Roadmaps de Backend 2026: Canales especializados ya incluyen a Bun como una herramienta esencial en la ruta de aprendizaje de backend para este año, destacando su uso en arquitecturas de alto rendimiento. 
+Conceptos Clave para Estudiar en 2026:
+Soporte Nativo de TypeScript y JSX: No necesitas transpiladores externos como tsc o babel.
+Gestión de Paquetes: Practica con bun install, que es significativamente más rápido que npm o yarn.
+Web Standard APIs: Bun implementa estándares modernos como fetch, Request y Response directamente en el runtime.
+ElysiaJS: Es recomendable estudiar este framework específicamente diseñado para Bun, optimizado para aprovechar su velocidad al máximo. 
